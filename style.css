@@ -1,0 +1,109 @@
+  /* Fuente limpia */
+  @import url('https://fonts.googleapis.com/css2?family=Product+Sans&display=swap');
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-shadow: none;
+  }
+
+  body {
+    font-family: 'Product Sans', Arial, sans-serif;
+    background: #fff;
+    margin: 50px auto;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 64px;
+    margin-bottom: 30px;
+    font-weight: 700;
+  }
+
+  /* Contenedor del input y boton */
+  .buscador-container {
+    position: relative;
+    display: inline-flex;
+    width: 450px;
+    max-width: 90vw;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    box-shadow: 0 2px 5px rgb(0 0 0 / 0.2);
+  }
+
+  #busqueda {
+    flex-grow: 1;
+    border: none;
+    font-size: 18px;
+    padding: 10px;
+    outline: none;
+    border-radius: 24px 0 0 24px;
+  }
+
+  button#btnBuscar {
+    background-color: #4285F4;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    font-size: 18px;
+    border-radius: 0 24px 24px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  button#btnBuscar:hover {
+    background-color: #357ae8;
+  }
+
+  #sugerencias {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #dfe1e5;
+    border-top: none;
+    max-height: 180px;
+    overflow-y: auto;
+    border-radius: 0 0 24px 24px;
+    z-index: 1000;
+  }
+
+  .sugerencia-item {
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  .sugerencia-item:hover {
+    background-color: #f1f3f4;
+  }
+
+  #resultados {
+    margin-top: 40px;
+    width: 600px;
+    max-width: 90vw;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+  }
+
+  .resultado {
+    margin-bottom: 20px;
+  }
+
+  .titulo {
+    font-size: 20px;
+    color: #1a0dab;
+    font-weight: 500;
+    cursor: default;
+    text-decoration: none;
+  }
+
+  .descripcion {
+    font-size: 16px;
+    color: #4d5156;
+  }
